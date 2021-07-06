@@ -1,1 +1,0 @@
-The FastJ Wiki has moved to: https://fastj.tech/fastj/wiki/intro
