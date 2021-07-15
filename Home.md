@@ -1,1 +1,1 @@
-The FastJ Wiki has moved to: https://fastj.tech/fastj/wiki/intro
+The FastJ Wiki has moved to: https://fastj.tech/wiki/intro
